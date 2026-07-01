@@ -1,0 +1,68 @@
+canonical_identifier: bkk:krp/KR6p0005/X/v1
+canonical_location: https://kanripo.org/bkk/KR6p0005/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 釋觀無量壽佛經記
+  identifiers:
+    krp: KR6p0005
+    cbeta: X22n0405
+    cbeta_old_id: X22n0405
+    authorityid: CA0003110
+    json_key: X0405
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X22/X22n0405.xml
+    old_id: X22n0405
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0005_000-X.yaml, hash: 'sha256:9a039236ceb8c531283754504a2f8c63c9fc2a8cfc0874322fff71eb00de8607'}
+  - {seq: 1, filename: KR6p0005_001-X.yaml, hash: 'sha256:13b6632f8529185f413e2bc27e722b205821cf180b24d8603450d39444b16135'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6p0005_000-X.markers.yaml, hash: 'sha256:c69850eb8be695e74213bf808cdabe360c1489503660c7fff76b945b55464ce3'}
+  - {seq: 1, role: markers, filename: assets/KR6p0005_001-X.markers.yaml, hash: 'sha256:f1dea71715a46f43932c145e29857a06855721f6e7f82c463499f70ecd8b453e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6p0005_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 405-A 刻釋觀無量壽經記序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0005_X_000-mulu-2
+    span:
+    - front
+    - 511
+    - 511
+  label: 釋觀無量壽佛經記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0005_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 13617
+  label: 釋觀無量壽佛經記
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0005_X_001-mulu-1
+    span:
+    - body
+    - 13377
+    - 13377
+  label: No. 405-B
+  type: mulu
+  level: 1
+hash: sha256:40abd64a41f35bf7f6de941cfe324d78fed84c1e3dfa2784a39a0d79e8741c1a
