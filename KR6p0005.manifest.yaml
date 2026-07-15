@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6p0005/v1
 canonical_location: https://kanripo.org/bkk/KR6p0005/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 釋觀無量壽佛經記
   identifiers:
@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6p0005_000.yaml, hash: 'sha256:9a039236ceb8c531283754504a2f8c63c9fc2a8cfc0874322fff71eb00de8607'}
-  - {seq: 1, filename: KR6p0005_001.yaml, hash: 'sha256:13b6632f8529185f413e2bc27e722b205821cf180b24d8603450d39444b16135'}
+  - {seq: 0, filename: KR6p0005_000.yaml, hash: 'sha256:016e07f6e06c6eee862b7d93ed59ddb5ff513da4874c7c480ae07397afe3731e'}
+  - {seq: 1, filename: KR6p0005_001.yaml, hash: 'sha256:2e7115ae741878edbebe2528496a5add68c90842964179356b7daa07b20cabf5'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0005_000.markers.yaml, hash: 'sha256:b5a3d8113d3cdc9d94562519a90cfd119220f37a4772c3329b2d42811def4ed7'}
-  - {seq: 1, role: markers, filename: assets/KR6p0005_001.markers.yaml, hash: 'sha256:59596934073cabb9c4de063b87f5c8bfef9ffdb6148b03f49324ed06c21d6ebd'}
+  - {seq: 0, role: markers, filename: assets/KR6p0005_000.markers.yaml, hash: 'sha256:d832a8ec912be66a8d10adca6bd4ba245aa755c99f0595d0ea52de838730982b'}
+  - {seq: 1, role: markers, filename: assets/KR6p0005_001.markers.yaml, hash: 'sha256:f83b0e15751050fb64cd2f06703ec7423112303ed3a84ffba6ed93e61c7d0418'}
 table_of_contents:
 - ref:
     seq: 0
@@ -67,4 +67,7 @@ table_of_contents:
   label: No. 405-B
   type: mulu
   level: 1
-hash: sha256:cf7f37fe607cc20b5530701ef6d4e1ba56f0457f85d2f2a0d5a6d91aef2796ba
+hash: sha256:59f65193d02cf2576871e8b1a80574c6b7f2c3fd3386deb2cf493f9c792a73a5
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
