@@ -21,17 +21,17 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6p0005_000.yaml, hash: 'sha256:016e07f6e06c6eee862b7d93ed59ddb5ff513da4874c7c480ae07397afe3731e'}
+  - {seq: 0, filename: KR6p0005_000.yaml, hash: 'sha256:7a3a6f987e948bee32c6c04ade153a4e32677a37d1084266434847c4c49e04f3'}
   - {seq: 1, filename: KR6p0005_001.yaml, hash: 'sha256:2e7115ae741878edbebe2528496a5add68c90842964179356b7daa07b20cabf5'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0005_000.markers.yaml, hash: 'sha256:d832a8ec912be66a8d10adca6bd4ba245aa755c99f0595d0ea52de838730982b'}
+  - {seq: 0, role: markers, filename: assets/KR6p0005_000.markers.yaml, hash: 'sha256:061f250e37743144840248f7fa28327e11de39d1eeb204a1eeda9915c4c6570d'}
   - {seq: 1, role: markers, filename: assets/KR6p0005_001.markers.yaml, hash: 'sha256:f83b0e15751050fb64cd2f06703ec7423112303ed3a84ffba6ed93e61c7d0418'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6p0005_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 405-A 刻釋觀無量壽經記序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0005_X_000-mulu-2
     span:
-    - front
+    - body
     - 511
     - 511
   label: 釋觀無量壽佛經記
@@ -67,7 +67,7 @@ table_of_contents:
   label: No. 405-B
   type: mulu
   level: 1
-hash: sha256:59f65193d02cf2576871e8b1a80574c6b7f2c3fd3386deb2cf493f9c792a73a5
+hash: sha256:86abee501a345dc3b6a9bc7b45b46e4a26413cc7a6a05948dd269b21f8d0e691
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
